@@ -17,7 +17,6 @@ loss = [2, 3, 12]
 
 def simulate():
     gamble_roll = sum(random.choices(dice, k=2))
-
     if gamble_roll in win:
         return True
     elif gamble_roll in loss:
